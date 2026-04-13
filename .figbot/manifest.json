@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "projectName": "ParaSta MVP",
+  "timestamp": "2026-04-13T01:18:43.943Z",
+  "date": "2026-04-13",
+  "previousVersion": null,
+  "frames": [
+    {
+      "path": "MVP_0.4/01_온보딩 / 01_01_온보딩_스플래쉬.pdf",
+      "hash": "",
+      "title": "온보딩 스플래시 (웰컴 메시지)",
+      "group": "01_온보딩",
+      "briefDescription": "앱 최초 설치 후 진입 시 보여지는 스플래시 화면으로, n초 후 다음 화면으로 자동 전환됨",
+      "connections": [
+        {
+          "trigger": "n초 후 자동 전환",
+          "targetScreen": "온보딩 다음 화면 (로그인 또는 회원가입 화면 추정)"
+        }
+      ]
+    }
+  ],
+  "styleFrames": [],
+  "stats": {
+    "totalScreens": 1,
+    "totalStyles": 0,
+    "added": 1,
+    "modified": 0,
+    "removed": 0,
+    "unchanged": 0
+  }
+}
