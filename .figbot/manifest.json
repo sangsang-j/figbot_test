@@ -1,31 +1,44 @@
 {
-  "version": 1,
+  "version": 2,
   "projectName": "ParaSta MVP",
-  "timestamp": "2026-04-13T01:18:43.943Z",
+  "timestamp": "2026-04-13T07:02:49.553Z",
   "date": "2026-04-13",
-  "previousVersion": null,
+  "previousVersion": 1,
   "frames": [
     {
       "path": "MVP_0.4/01_온보딩 / 01_01_온보딩_스플래쉬.pdf",
       "hash": "",
-      "title": "온보딩 스플래시 (웰컴 메시지)",
+      "title": "스플래시 (웰컴 메시지)",
       "group": "01_온보딩",
-      "briefDescription": "앱 최초 설치 후 진입 시 보여지는 스플래시 화면으로, n초 후 다음 화면으로 자동 전환됨",
+      "briefDescription": "앱 최초 진입 시 표시되는 스플래시 화면으로, 로딩 완료 후 다음 화면으로 자동 전환됩니다.",
+      "connections": [
+        {
+          "trigger": "로딩 완료 후 자동 전환",
+          "targetScreen": "온보딩 다음 화면 (로그인 또는 회원가입 선택 화면 추정)"
+        }
+      ]
+    },
+    {
+      "path": "MVP_0.4/01_온보딩 / 01_28_온보딩_회원가입_지갑.pdf",
+      "hash": "",
+      "title": "신규 고객 환영 화면 (회원가입 지갑)",
+      "group": "01_온보딩",
+      "briefDescription": "신규 고객 확인 후 노출되는 환영 화면으로, n초 후 다음 화면으로 자동 전환됩니다.",
       "connections": [
         {
           "trigger": "n초 후 자동 전환",
-          "targetScreen": "온보딩 다음 화면 (로그인 또는 회원가입 화면 추정)"
+          "targetScreen": "회원가입 지갑 생성 또는 홈 화면 추정"
         }
       ]
     }
   ],
   "styleFrames": [],
   "stats": {
-    "totalScreens": 1,
+    "totalScreens": 2,
     "totalStyles": 0,
-    "added": 1,
+    "added": 2,
     "modified": 0,
-    "removed": 0,
+    "removed": 1,
     "unchanged": 0
   }
 }
